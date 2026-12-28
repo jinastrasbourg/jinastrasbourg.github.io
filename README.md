@@ -1,4 +1,4 @@
-# read.jinastrasbourg.fr
+# Jina
 
 Publishes a copy of the public pages of [jinastrasbourg.fr](https://jinastrasbourg.fr) on GitHub Pages.
 

@@ -23,7 +23,7 @@ jobs:
       - id: copy
         run: python3 mirror.py
         env:
-          COPY: https://read.jinastrasbourg.fr
+          COPY: https://jinastrasbourg9188326738.github.io/read
       - if: steps.copy.outputs.changed == 'true'
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
